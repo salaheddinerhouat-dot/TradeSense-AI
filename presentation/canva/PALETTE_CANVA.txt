@@ -1,0 +1,43 @@
+TerraScore — Palette Canva
+============================
+
+COULEURS PRINCIPALES (Brand Kit Canva)
+--------------------------------------
+Nom                  Hex       Usage
+Vert profond         #0B3D2E   Titres, headers, slide titre
+Vert émeraude        #1A6B4A   Accents, badges, boutons
+Teal                 #14B8A6   Graphiques climat, highlights
+Or / Ambre           #F59E0B   Chiffres clés, callouts
+Ardoise foncé        #0F172A   Texte principal
+Ardoise clair        #64748B   Texte secondaire
+Fond                 #F8FAFC   Background slides
+Vert clair           #D1FAE5   Encadrés, citations
+Rouge risque         #EF4444   Alertes, zones à risque
+
+POLICES CANVA
+-------------
+Titres     : Plus Jakarta Sans Bold (ou Montserrat Bold)
+Sous-titres: Plus Jakarta Sans SemiBold
+Corps      : Inter Regular (ou Open Sans)
+Chiffres   : Montserrat Bold, taille 32-48
+
+ÉLÉMENTS CANVA À RECHERCHER
+----------------------------
+- "Morocco map" (carte régions)
+- "Water drop icon" (stress hydrique)
+- "Bank icon" / "Finance chart"
+- "Machine learning" / "AI brain"
+- "Dashboard mockup"
+- "Green business presentation template"
+
+GRAPHIQUES À IMPORTER (dossier charts/)
+----------------------------------------
+01_auc_comparison.png      → Slide Résultats
+02_metrics_comparison.png  → Slide Résultats
+03_sector_gain.png         → Slide Sectoriel
+04_regional_scores.png     → Slide Régional
+05_shap_importance.png     → Slide SHAP
+06_banking_impact.png      → Slide Impact
+07_crisp_dm.png            → Slide Méthodo
+08_data_sources.png        → Slide Données
+09_roc_curves.png          → Slide ROC
