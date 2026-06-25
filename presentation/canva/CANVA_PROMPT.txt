@@ -1,0 +1,33 @@
+Crée une présentation professionnelle de 19 slides pour une soutenance de Master en Finance et Data Science.
+
+Titre : TerraScore — Scoring de Crédit Intelligent Intégrant le Risque Climatique
+Auteur : RHOUAT Salaheddine, FSJES Mohammedia, 2025-2026
+Encadrant : Pr. TALHAOUI Mohamed Amine
+
+Style visuel :
+- Couleurs : vert profond #0B3D2E, émeraude #1A6B4A, teal #14B8A6, or #F59E0B
+- Style : professionnel, fintech, finance durable, académique
+- Polices : Plus Jakarta Sans, Montserrat
+- Inclure des graphiques, diagrammes, cartes et KPI cards
+- Design moderne type Canva Business Presentation
+
+Contenu par slide :
+1. Page titre TerraScore avec sous-titre scoring crédit climatique
+2. Plan : contexte, hypothèses, méthodo, données, résultats, plateforme, conclusion
+3. Contexte Maroc : vulnérabilité climatique, 660K PME, 23% accès crédit, NPL secteurs
+4. Problématique : intégrer climat dans scoring PME marocaines
+5. Hypothèses H1 H2 H3 H4
+6. Méthodologie CRISP-DM, N=3000, nested CV, SMOTE
+7. Plateforme TerraScore : scoring, dashboard, carte Maroc, multilingue
+8. Architecture Python Streamlit XGBoost Plotly
+9. Données : financières, climatiques WRI, macro HCP BAM
+10. Modèles C1 LogReg, C2 XGB financier, C3 XGB complet
+11. Résultats : AUC 0.891 vs 0.820, recall +16.8%, graphique barres
+12. Courbes ROC, test DeLong p<0.001
+13. Analyse sectorielle agriculture +11 pts AUC
+14. Cartographie régionale Maroc scores risque
+15. SHAP top variables stress hydrique
+16. Impact bancaire 6.2M MAD économisés
+17. Limites et perspectives déploiement
+18. Conclusion contributions
+19. Merci questions
